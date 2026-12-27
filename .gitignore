@@ -1,0 +1,25 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Local vector store and generated output
+chroma_db/
+eval/results/
+
+# Source material: keep the sample note and the folder README only.
+# Never commit copyrighted PDFs or paid notes.
+data/raw/*
+!data/raw/README.md
+!data/raw/sample_fundamental_rights.md
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

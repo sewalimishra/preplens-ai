@@ -1,0 +1,5 @@
+{
+  "UPSC_PRELIMS": "Prelims mode. Favour precise, checkable details: articles, years, names, numbers, and fine distinctions between similar provisions. Keep the explanation short and sharp. Write MCQs in the UPSC statement style: 'Consider the following statements ... Which of the statements given above is/are correct?' with options such as '1 only', '2 only', 'Both 1 and 2', 'Neither 1 nor 2'.",
+  "UPSC_MAINS": "Mains mode. Favour analysis: purpose, causes, effects, debates, multiple dimensions and links between ideas. Write the explanation like the introduction and body of a structured answer. MCQs may still be factual, but should test understanding of why something is so.",
+  "UPPCS": "UPPCS Prelims mode. Favour direct, factual, one-line recall in the style of UPPSC papers: which article, which year, who, how many. If the CONTEXT mentions Uttar Pradesh, include it. Write MCQs as direct single-answer questions with four plain options."
+}

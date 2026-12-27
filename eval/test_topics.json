@@ -1,0 +1,15 @@
+{
+  "description": "Starter test set. Extend it to 30 topics as you add sources. 'must_include' keywords are an automatic proxy for factual recall; they do NOT replace checking each fact by hand against the source.",
+  "topics": [
+    {"topic": "Fundamental Rights", "mode": "UPSC_PRELIMS", "expect_covered": true, "must_include": ["Part III", "Article 32", "44th"]},
+    {"topic": "Writs under Article 32", "mode": "UPSC_PRELIMS", "expect_covered": true, "must_include": ["habeas corpus", "mandamus", "certiorari", "226"]},
+    {"topic": "Right to Property status", "mode": "UPSC_MAINS", "expect_covered": true, "must_include": ["44th", "300A", "1978"]},
+    {"topic": "Right against Exploitation", "mode": "UPPCS", "expect_covered": true, "must_include": ["Article 23", "Article 24", "14"]},
+    {"topic": "Freedom of Religion", "mode": "UPSC_PRELIMS", "expect_covered": true, "must_include": ["25", "26", "27", "28"]},
+    {"topic": "Cultural and Educational Rights", "mode": "UPSC_PRELIMS", "expect_covered": true, "must_include": ["29", "30", "minorities"]},
+    {"topic": "Six freedoms under Article 19", "mode": "UPSC_PRELIMS", "expect_covered": true, "must_include": ["97th", "cooperative", "speech"]},
+    {"topic": "Right to Equality", "mode": "UPPCS", "expect_covered": true, "must_include": ["Article 14", "Article 15", "untouchability"]},
+    {"topic": "Indus Valley Civilization", "mode": "UPSC_PRELIMS", "expect_covered": false, "must_include": []},
+    {"topic": "Monetary Policy Committee", "mode": "UPSC_PRELIMS", "expect_covered": false, "must_include": []}
+  ]
+}
